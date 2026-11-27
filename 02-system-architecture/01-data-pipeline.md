@@ -4,6 +4,8 @@
 
 ## 一、端到端具身数据流转架构
 
+![具身四层数据金字塔与标准化流水线](../assets/data-pyramid-pipeline.svg)
+
 ```mermaid
 flowchart LR
     subgraph Collect["1. 多源异构采集层"]

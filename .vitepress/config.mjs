@@ -23,7 +23,8 @@ export default defineConfig({
         items: [
           { text: '01. 具身智能的本质区别', link: '/00-start-here/01-what-is-embodied' },
           { text: '02. 黑话祛魅词典', link: '/00-start-here/02-jargon-buster' },
-          { text: '03. 不同背景转行与入门路径', link: '/00-start-here/03-learning-roadmap' }
+          { text: '03. 不同背景转行与入门路径', link: '/00-start-here/03-learning-roadmap' },
+          { text: '04. 求职与面试硬核题库', link: '/00-start-here/04-interview-guide' }
         ]
       },
       {
@@ -44,7 +45,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '03. 玩家图谱：全球 17 大公司逆向',
+        text: '03. 玩家图谱：全球 21 大公司逆向',
         items: [
           { text: '全球玩家全景对比矩阵', link: '/03-company-teardowns/landscape-matrix' },
           { text: '海外 · Physical Intelligence (π)', link: '/03-company-teardowns/overseas/physical-intelligence' },
@@ -55,6 +56,8 @@ export default defineConfig({
           { text: '海外 · 1X Technologies NEO', link: '/03-company-teardowns/overseas/1x-technologies' },
           { text: '海外 · Google DeepMind Robotics', link: '/03-company-teardowns/overseas/google-deepmind-robotics' },
           { text: '海外 · Agility Robotics Digit', link: '/03-company-teardowns/overseas/agility-robotics' },
+          { text: '海外 · Apptronik Apollo 2', link: '/03-company-teardowns/overseas/apptronik' },
+          { text: '海外 · Sanctuary AI', link: '/03-company-teardowns/overseas/sanctuary-ai' },
           { text: '国内 · 宇树科技 Unitree', link: '/03-company-teardowns/china/unitree' },
           { text: '国内 · 智元机器人 AgiBot', link: '/03-company-teardowns/china/agibot' },
           { text: '国内 · 银河通用 Galbot', link: '/03-company-teardowns/china/galbot' },
@@ -63,7 +66,9 @@ export default defineConfig({
           { text: '国内 · 星海图 Galaxea AI', link: '/03-company-teardowns/china/galaxea' },
           { text: '国内 · 逐际动力 LimX Dynamics', link: '/03-company-teardowns/china/limx-dynamics' },
           { text: '国内 · 傅利叶智能 Fourier', link: '/03-company-teardowns/china/fourier' },
-          { text: '国内 · 千寻智能 Spirit AI', link: '/03-company-teardowns/china/spirit-ai' }
+          { text: '国内 · 千寻智能 Spirit AI', link: '/03-company-teardowns/china/spirit-ai' },
+          { text: '国内 · 优必选 UBTECH', link: '/03-company-teardowns/china/ubtech' },
+          { text: '国内 · 乐聚智能 Leju KUAVO', link: '/03-company-teardowns/china/leju' }
         ]
       },
       {

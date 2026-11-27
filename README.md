@@ -1,9 +1,9 @@
 # Embodied AI Guide：具身智能全栈认知与玩家图谱
 
-> **重认知、轻代码｜拒绝论文堆砌与公关通稿，用高清全栈架构图、犀利路线权衡（Trade-off）与全球 17 家头部玩家技术栈逆向拆解，帮你建立具身智能的硬核全局观。**
+> **重认知、轻代码｜拒绝论文堆砌与公关通稿，用高清全栈架构图、犀利路线权衡（Trade-off）与全球 21 家头部玩家技术栈逆向拆解，帮你建立具身智能的硬核全局观。**
 
 [![Content Style](https://img.shields.io/badge/定位-重认知·轻代码-0EA5E9)](#)
-[![Teardowns](https://img.shields.io/badge/玩家逆向-海外8家%20%2B%20国内9家-F59E0B)](03-company-teardowns/landscape-matrix.md)
+[![Teardowns](https://img.shields.io/badge/玩家逆向-海外10家%20%2B%20国内11家-F59E0B)](03-company-teardowns/landscape-matrix.md)
 [![Format](https://img.shields.io/badge/形式-开源电子书%20%2B%205期视频脚本-10B981)](#视频合集入口)
 [![Updated](https://img.shields.io/badge/追踪周期-2026%20持续更新-8B5CF6)](05-frontier-updates/2026-monthly-log.md)
 
@@ -28,6 +28,7 @@
 - [01. 具身智能的本质区别：为什么“LLM + 机械臂”不是具身智能？](00-start-here/01-what-is-embodied.md)
 - [02. 黑话祛魅词典：VLA、世界模型、Sim2Real、遥操作、大小脑](00-start-here/02-jargon-buster.md)
 - [03. 不同背景（软件 / 算法 / 自动化）的转行与入门路径](00-start-here/03-learning-roadmap.md)
+- [04. 具身智能求职与面试硬核题库（算法 / Data Infra / 真机部署）](00-start-here/04-interview-guide.md)
 
 ### 01. 路线之争：行业核心分歧与权衡
 - [端到端 VLA vs 世界模型（World Model）](01-tech-debates/vla-vs-world-model.md)
@@ -40,10 +41,10 @@
 - [03. 真机部署：推理加速、端云协同与误差收敛](02-system-architecture/03-sim2real-and-deploy.md)
 - [04. 硬件约束：灵巧手、视触觉传感器与算力功耗墙](02-system-architecture/04-hardware-constraints.md)
 
-### 03. 玩家图谱：全球 17 家头部公司技术栈逆向
-- [全球 17 家玩家全景对比矩阵 & 战略四象限图谱](03-company-teardowns/landscape-matrix.md) ｜ [5 维统一拆解模板](03-company-teardowns/_TEMPLATE.md)
-- **海外先锋（8 家）**：[Physical Intelligence (π)](03-company-teardowns/overseas/physical-intelligence.md) ｜ [Google DeepMind](03-company-teardowns/overseas/google-deepmind-robotics.md) ｜ [Figure AI](03-company-teardowns/overseas/figure-ai.md) ｜ [Skild AI](03-company-teardowns/overseas/skild-ai.md) ｜ [Tesla Optimus](03-company-teardowns/overseas/tesla-optimus.md) ｜ [Boston Dynamics](03-company-teardowns/overseas/boston-dynamics.md) ｜ [Agility Robotics](03-company-teardowns/overseas/agility-robotics.md) ｜ [1X Tech NEO](03-company-teardowns/overseas/1x-technologies.md)
-- **国内主力（9 家）**：[宇树科技](03-company-teardowns/china/unitree.md) ｜ [智元机器人](03-company-teardowns/china/agibot.md) ｜ [银河通用](03-company-teardowns/china/galbot.md) ｜ [星动纪元](03-company-teardowns/china/robot-era.md) ｜ [自变量机器人](03-company-teardowns/china/x-square-robot.md) ｜ [星海图](03-company-teardowns/china/galaxea.md) ｜ [逐际动力](03-company-teardowns/china/limx-dynamics.md) ｜ [傅利叶智能](03-company-teardowns/china/fourier.md) ｜ [千寻智能](03-company-teardowns/china/spirit-ai.md)
+### 03. 玩家图谱：全球 21 家头部公司技术栈逆向
+- [全球 21 家玩家全景对比矩阵 & 战略四象限图谱](03-company-teardowns/landscape-matrix.md) ｜ [5 维统一拆解模板](03-company-teardowns/_TEMPLATE.md)
+- **海外先锋（10 家）**：[Physical Intelligence (π)](03-company-teardowns/overseas/physical-intelligence.md) ｜ [Google DeepMind](03-company-teardowns/overseas/google-deepmind-robotics.md) ｜ [Figure AI](03-company-teardowns/overseas/figure-ai.md) ｜ [Skild AI](03-company-teardowns/overseas/skild-ai.md) ｜ [Tesla Optimus](03-company-teardowns/overseas/tesla-optimus.md) ｜ [Boston Dynamics](03-company-teardowns/overseas/boston-dynamics.md) ｜ [Agility Robotics](03-company-teardowns/overseas/agility-robotics.md) ｜ [Apptronik](03-company-teardowns/overseas/apptronik.md) ｜ [Sanctuary AI](03-company-teardowns/overseas/sanctuary-ai.md) ｜ [1X Tech NEO](03-company-teardowns/overseas/1x-technologies.md)
+- **国内主力（11 家）**：[宇树科技](03-company-teardowns/china/unitree.md) ｜ [智元机器人](03-company-teardowns/china/agibot.md) ｜ [银河通用](03-company-teardowns/china/galbot.md) ｜ [星动纪元](03-company-teardowns/china/robot-era.md) ｜ [自变量机器人](03-company-teardowns/china/x-square-robot.md) ｜ [星海图](03-company-teardowns/china/galaxea.md) ｜ [逐际动力](03-company-teardowns/china/limx-dynamics.md) ｜ [傅利叶智能](03-company-teardowns/china/fourier.md) ｜ [千寻智能](03-company-teardowns/china/spirit-ai.md) ｜ [优必选](03-company-teardowns/china/ubtech.md) ｜ [乐聚智能](03-company-teardowns/china/leju.md)
 
 ### 04. 买手级精选 & 05. 前沿月报
 - [必读论文精讲（4 大演进脉络 · 买手级精选）](04-curated-radar/must-read-papers.md)
