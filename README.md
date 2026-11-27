@@ -1,10 +1,10 @@
 # Embodied AI Guide：具身智能全栈认知与玩家图谱
 
-> **重认知、轻代码｜拒绝论文堆砌与公关通稿，用高清全栈架构图、犀利路线权衡（Trade-off）与全球 9 大玩家技术栈逆向拆解，帮你建立具身智能的硬核全局观。**
+> **重认知、轻代码｜拒绝论文堆砌与公关通稿，用高清全栈架构图、犀利路线权衡（Trade-off）与全球 13 家头部玩家技术栈逆向拆解，帮你建立具身智能的硬核全局观。**
 
 [![Content Style](https://img.shields.io/badge/定位-重认知·轻代码-0EA5E9)](#)
-[![Teardowns](https://img.shields.io/badge/玩家逆向-海外4家%20%2B%20国内5家-F59E0B)](03-company-teardowns/landscape-matrix.md)
-[![Format](https://img.shields.io/badge/形式-开源电子书%20%2B%20视频推演-10B981)](#视频合集入口)
+[![Teardowns](https://img.shields.io/badge/玩家逆向-海外6家%20%2B%20国内7家-F59E0B)](03-company-teardowns/landscape-matrix.md)
+[![Format](https://img.shields.io/badge/形式-开源电子书%20%2B%205期视频脚本-10B981)](#视频合集入口)
 [![Updated](https://img.shields.io/badge/追踪周期-2026%20持续更新-8B5CF6)](05-frontier-updates/2026-monthly-log.md)
 
 ![Embodied AI Guide 全栈全景架构图](assets/embodied-ai-panorama.svg)
@@ -40,15 +40,15 @@
 - [03. 真机部署：推理加速、端云协同与误差收敛](02-system-architecture/03-sim2real-and-deploy.md)
 - [04. 硬件约束：灵巧手、视触觉传感器与算力功耗墙](02-system-architecture/04-hardware-constraints.md)
 
-### 03. 玩家图谱：全球 9 大头部公司技术栈逆向
-- [全球头部玩家全景对比矩阵（技术路线 × 落地场景）](03-company-teardowns/landscape-matrix.md) ｜ [5 维统一拆解模板](03-company-teardowns/_TEMPLATE.md)
-- **海外先锋**：[Physical Intelligence (π)](03-company-teardowns/overseas/physical-intelligence.md) ｜ [Figure AI](03-company-teardowns/overseas/figure-ai.md) ｜ [Skild AI](03-company-teardowns/overseas/skild-ai.md) ｜ [Tesla Optimus](03-company-teardowns/overseas/tesla-optimus.md)
-- **国内主力**：[宇树科技](03-company-teardowns/china/unitree.md) ｜ [智元机器人](03-company-teardowns/china/agibot.md) ｜ [银河通用](03-company-teardowns/china/galbot.md) ｜ [星动纪元](03-company-teardowns/china/robot-era.md) ｜ [自变量机器人](03-company-teardowns/china/x-square-robot.md)
+### 03. 玩家图谱：全球 13 家头部公司技术栈逆向
+- [全球 13 家玩家战略四象限图谱 & 全景对比矩阵](03-company-teardowns/landscape-matrix.md) ｜ [5 维统一拆解模板](03-company-teardowns/_TEMPLATE.md)
+- **海外先锋（6 家）**：[Physical Intelligence (π)](03-company-teardowns/overseas/physical-intelligence.md) ｜ [Figure AI](03-company-teardowns/overseas/figure-ai.md) ｜ [Skild AI](03-company-teardowns/overseas/skild-ai.md) ｜ [Tesla Optimus](03-company-teardowns/overseas/tesla-optimus.md) ｜ [Boston Dynamics](03-company-teardowns/overseas/boston-dynamics.md) ｜ [1X Tech NEO](03-company-teardowns/overseas/1x-technologies.md)
+- **国内主力（7 家）**：[宇树科技](03-company-teardowns/china/unitree.md) ｜ [智元机器人](03-company-teardowns/china/agibot.md) ｜ [银河通用](03-company-teardowns/china/galbot.md) ｜ [星动纪元](03-company-teardowns/china/robot-era.md) ｜ [自变量机器人](03-company-teardowns/china/x-square-robot.md) ｜ [星海图](03-company-teardowns/china/galaxea.md) ｜ [逐际动力](03-company-teardowns/china/limx-dynamics.md)
 
 ### 04. 买手级精选 & 05. 前沿月报
-- [必读论文精讲（按演进脉络）](04-curated-radar/must-read-papers.md)
-- [开源框架与数据集点评（附避坑指南）](04-curated-radar/open-source-picks.md)
-- [2026 前沿月报：持续追踪重磅发布与路线变更](05-frontier-updates/2026-monthly-log.md)
+- [必读论文精讲（4 大演进脉络 · 买手级精选）](04-curated-radar/must-read-papers.md)
+- [开源框架与数据集点评（附一线避坑指南）](04-curated-radar/open-source-picks.md)
+- [2026 前沿月报与年度脉络复盘](05-frontier-updates/2026-monthly-log.md)
 
 ---
 
@@ -60,7 +60,9 @@
 | :--- | :--- | :--- | :--- |
 | **EP01** | 00-01 本质区别 & 全书全景图 | [EP01 推演脚本](video-scripts/EP01-embodied-panorama.md) | `[待发布后填入链接]` |
 | **EP02** | 01-01 端到端 VLA vs 世界模型 | [EP02 推演脚本](video-scripts/EP02-vla-vs-world-model.md) | `[待发布后填入链接]` |
-| **EP03** | 03 海内外 9 家头部具身公司硬核拆解 | [EP03 推演脚本](video-scripts/EP03-company-teardowns.md) | `[待发布后填入链接]` |
+| **EP03** | 03 海内外头部具身公司硬核拆解 | [EP03 推演脚本](video-scripts/EP03-company-teardowns.md) | `[待发布后填入链接]` |
+| **EP04** | 01-02 & 02-01 四层数据金字塔与数据基建 | [EP04 推演脚本](video-scripts/EP04-data-and-sim2real.md) | `[待发布后填入链接]` |
+| **EP05** | 02-03 & 02-04 真机延迟预算、RTC 与硬件功耗墙 | [EP05 推演脚本](video-scripts/EP05-hardware-and-deploy.md) | `[待发布后填入链接]` |
 
 ---
 

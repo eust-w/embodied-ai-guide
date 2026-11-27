@@ -1,4 +1,4 @@
-# 海外先锋玩家拆解目录（全部 4 家已发布）
+# 海外先锋玩家拆解目录（全部 6 家已发布）
 
 > 所有拆解均严格遵循 [5 维统一模板](../_TEMPLATE.md)。
 
@@ -6,3 +6,5 @@
 - [Figure AI：软硬一体全栈通用人形与 Helix 双系统闭环](figure-ai.md)
 - [Skild AI：Omni-Bodied 跨形态大脑与物理自博弈路线](skild-ai.md)
 - [Tesla Optimus：FSD 端到端迁移与百万级制造规模押注](tesla-optimus.md)
+- [Boston Dynamics (Electric Atlas)：工业级电动量产与 LBM 强强联合](boston-dynamics.md)
+- [1X Technologies (NEO)：C 端家庭人形订阅制与人机混合数据飞轮](1x-technologies.md)

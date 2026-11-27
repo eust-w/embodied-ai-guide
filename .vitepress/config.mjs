@@ -14,6 +14,7 @@ export default defineConfig({
       { text: '01 路线之争', link: '/01-tech-debates/vla-vs-world-model' },
       { text: '02 硬核全栈', link: '/02-system-architecture/01-data-pipeline' },
       { text: '03 玩家图谱', link: '/03-company-teardowns/landscape-matrix' },
+      { text: '04 买手精选', link: '/04-curated-radar/must-read-papers' },
       { text: '05 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
     ],
     sidebar: [
@@ -43,18 +44,22 @@ export default defineConfig({
         ]
       },
       {
-        text: '03. 玩家图谱：全球 9 大公司逆向',
+        text: '03. 玩家图谱：全球 13 大公司逆向',
         items: [
           { text: '全球玩家全景对比矩阵', link: '/03-company-teardowns/landscape-matrix' },
           { text: '海外 · Physical Intelligence (π)', link: '/03-company-teardowns/overseas/physical-intelligence' },
           { text: '海外 · Figure AI', link: '/03-company-teardowns/overseas/figure-ai' },
           { text: '海外 · Skild AI', link: '/03-company-teardowns/overseas/skild-ai' },
           { text: '海外 · Tesla Optimus', link: '/03-company-teardowns/overseas/tesla-optimus' },
+          { text: '海外 · Boston Dynamics Atlas', link: '/03-company-teardowns/overseas/boston-dynamics' },
+          { text: '海外 · 1X Technologies NEO', link: '/03-company-teardowns/overseas/1x-technologies' },
           { text: '国内 · 宇树科技 Unitree', link: '/03-company-teardowns/china/unitree' },
           { text: '国内 · 智元机器人 AgiBot', link: '/03-company-teardowns/china/agibot' },
           { text: '国内 · 银河通用 Galbot', link: '/03-company-teardowns/china/galbot' },
           { text: '国内 · 星动纪元 ROBOTERA', link: '/03-company-teardowns/china/robot-era' },
-          { text: '国内 · 自变量机器人 X Square', link: '/03-company-teardowns/china/x-square-robot' }
+          { text: '国内 · 自变量机器人 X Square', link: '/03-company-teardowns/china/x-square-robot' },
+          { text: '国内 · 星海图 Galaxea AI', link: '/03-company-teardowns/china/galaxea' },
+          { text: '国内 · 逐际动力 LimX Dynamics', link: '/03-company-teardowns/china/limx-dynamics' }
         ]
       },
       {
