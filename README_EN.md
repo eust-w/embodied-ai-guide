@@ -44,7 +44,7 @@ Most `awesome-embodied-ai` repos are link graveyards. **Embodied AI Guide** is w
 - **01. Tech Debates**: [VLA vs. World Model](01-tech-debates/vla-vs-world-model.md) · [Sim vs. Real Data](01-tech-debates/sim-vs-real-data.md) · [Humanoid vs. Wheeled](01-tech-debates/humanoid-vs-wheeled.md)
 - **02. System Architecture**: [Data Pipeline](02-system-architecture/01-data-pipeline.md) · [Brain & Cerebellum](02-system-architecture/02-brain-and-cerebellum.md) · [Sim2Real & Deployment](02-system-architecture/03-sim2real-and-deploy.md) · [Hardware Constraints](02-system-architecture/04-hardware-constraints.md)
 - **03. Company Teardowns (21 Players)**: [Global Matrix](03-company-teardowns/landscape-matrix.md) · [Overseas (10)](03-company-teardowns/overseas/README.md) · [China (11)](03-company-teardowns/china/README.md)
-- **04. Curated Radar & 05. 2026 Frontier Log**: [L1→L4 Progressive Curriculum](04-curated-radar/progressive-curriculum.md) · [10-Pillar Milestone Papers](04-curated-radar/must-read-papers.md) · [6 Paper Deep-Dives](04-curated-radar/paper-deep-dives/README.md) · [Open-Source Picks](04-curated-radar/open-source-picks.md) · [2026 Monthly Log](05-frontier-updates/2026-monthly-log.md)
+- **04. Curated Radar & 05. 2026 Frontier Log**: [L1→L4 Progressive Curriculum](04-curated-radar/progressive-curriculum.md) · [10-Pillar Milestone Papers](04-curated-radar/must-read-papers.md) · [10 Paper Deep-Dives](04-curated-radar/paper-deep-dives/README.md) · [Open-Source Picks](04-curated-radar/open-source-picks.md) · [2026 Monthly Log](05-frontier-updates/2026-monthly-log.md)
 
 ---
 

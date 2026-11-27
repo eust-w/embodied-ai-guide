@@ -52,7 +52,7 @@
 ### 04. 买手级精选 & 05. 前沿月报
 - [L1 → L4 渐进式进阶总纲（从零入门到前沿无人区）](04-curated-radar/progressive-curriculum.md)
 - [10 大方向 · 里程碑论文全景精讲（L2 奠基 → L4 前沿）](04-curated-radar/must-read-papers.md)
-- [6 篇核心论文单篇硬核深挖（机制拆解 + 复现避坑）](04-curated-radar/paper-deep-dives/README.md)
+- [10 篇核心论文单篇硬核深挖（机制拆解 + 复现避坑）](04-curated-radar/paper-deep-dives/README.md)
 - [开源框架与数据集点评（附一线避坑指南）](04-curated-radar/open-source-picks.md)
 - [2026 前沿月报与年度脉络复盘](05-frontier-updates/2026-monthly-log.md)
 

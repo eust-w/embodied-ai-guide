@@ -6,7 +6,7 @@ export default defineConfig({
   description: '具身智能全栈认知与玩家图谱：重认知、轻代码的中文开源电子书',
   base: '/embodied-ai-guide/',
   lastUpdated: true,
-  srcExclude: ['**/node_modules/**', '**/video-scripts/**'],
+  srcExclude: ['**/node_modules/**', '**/video-scripts/**', '**/launch-kit/**'],
   themeConfig: {
     nav: [
       { text: '首页藏宝图', link: '/' },
@@ -94,6 +94,10 @@ export default defineConfig({
           { text: '精读 · 04 V-JEPA 2 & Cosmos', link: '/04-curated-radar/paper-deep-dives/04-vjepa2-and-world-models' },
           { text: '精读 · 05 ASAP & HumanPlus', link: '/04-curated-radar/paper-deep-dives/05-asap-real2sim2real' },
           { text: '精读 · 06 UMI & AgiBot World', link: '/04-curated-radar/paper-deep-dives/06-umi-and-agibot-world' },
+          { text: '精读 · 07 VoxPoser & ReKep', link: '/04-curated-radar/paper-deep-dives/07-voxposer-and-rekep' },
+          { text: '精读 · 08 GelSight & 触觉盲操', link: '/04-curated-radar/paper-deep-dives/08-gelsight-and-tactile-dexterity' },
+          { text: '精读 · 09 长程记忆 & 次优数据', link: '/04-curated-radar/paper-deep-dives/09-embodied-memory-and-long-horizon' },
+          { text: '精读 · 10 NaVILA & Mobile ALOHA', link: '/04-curated-radar/paper-deep-dives/10-navila-and-mobile-manipulation' },
           { text: '开源框架与避坑指南', link: '/04-curated-radar/open-source-picks' },
           { text: '2026 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
         ]
