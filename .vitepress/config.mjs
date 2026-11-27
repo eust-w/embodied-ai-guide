@@ -88,6 +88,12 @@ export default defineConfig({
         items: [
           { text: 'L1 → L4 渐进式进阶总纲', link: '/04-curated-radar/progressive-curriculum' },
           { text: '10 大方向里程碑论文全景', link: '/04-curated-radar/must-read-papers' },
+          { text: '精读 · 01 Diffusion Policy & ACT', link: '/04-curated-radar/paper-deep-dives/01-diffusion-policy-and-act' },
+          { text: '精读 · 02 π0 → π0.5 架构与共训', link: '/04-curated-radar/paper-deep-dives/02-pi0-and-pi05' },
+          { text: '精读 · 03 FAST 分词 & RTC 部署', link: '/04-curated-radar/paper-deep-dives/03-fast-and-rtc' },
+          { text: '精读 · 04 V-JEPA 2 & Cosmos', link: '/04-curated-radar/paper-deep-dives/04-vjepa2-and-world-models' },
+          { text: '精读 · 05 ASAP & HumanPlus', link: '/04-curated-radar/paper-deep-dives/05-asap-real2sim2real' },
+          { text: '精读 · 06 UMI & AgiBot World', link: '/04-curated-radar/paper-deep-dives/06-umi-and-agibot-world' },
           { text: '开源框架与避坑指南', link: '/04-curated-radar/open-source-picks' },
           { text: '2026 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
         ]

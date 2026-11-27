@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400">
+  <defs>
+    <linearGradient id="ddBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="400" rx="16" fill="url(#ddBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="560" y="38" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">6 篇核心论文精读：拼出完整具身智能底层工程认知</text>
+  <text x="560" y="62" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">每一篇精读都对应真实工程里的一个“卡脖子难题”，拒绝泛泛摘要</text>
+
+  <!-- Row 1 -->
+  <rect x="44" y="88" width="328" height="128" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="64" y="116" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">01 · Diffusion Policy &amp; ACT</text>
+  <text x="64" y="140" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：单步回归多峰平均塌陷</text>
+  <text x="64" y="162" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：条件扩散 + Action Chunking</text>
+  <text x="64" y="196" fill="#38BDF8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L2 动作生成基石</text>
+
+  <rect x="396" y="88" width="328" height="128" rx="12" fill="#1E293B" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="416" y="116" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">02 · π0 → π0.5 架构与共训</text>
+  <text x="416" y="140" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：高频连续动作 + 陌生家庭泛化</text>
+  <text x="416" y="162" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：Flow Matching + 异构数据共训</text>
+  <text x="416" y="196" fill="#FBBF24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L3 现代 VLA 标杆</text>
+
+  <rect x="748" y="88" width="328" height="128" rx="12" fill="#1E293B" stroke="#10B981" stroke-width="1.4"/>
+  <text x="768" y="116" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">03 · FAST 分词 &amp; RTC 部署</text>
+  <text x="768" y="140" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：训练太慢 + 异步执行块间跳变</text>
+  <text x="768" y="162" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：DCT 频域压缩 + 前缀条件续写</text>
+  <text x="768" y="196" fill="#34D399" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L3→L4 真机实时系统</text>
+
+  <!-- Row 2 -->
+  <rect x="44" y="240" width="328" height="128" rx="12" fill="#1E293B" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="64" y="268" fill="#DDD6FE" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">04 · V-JEPA 2 &amp; Cosmos</text>
+  <text x="64" y="292" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：百万小时无动作视频学物理规律</text>
+  <text x="64" y="314" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：隐空间预测 vs 生成式神经仿真</text>
+  <text x="64" y="348" fill="#C4B5FD" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L4 世界模型前沿</text>
+
+  <rect x="396" y="240" width="328" height="128" rx="12" fill="#1E293B" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="416" y="268" fill="#FECDD3" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">05 · ASAP &amp; HumanPlus</text>
+  <text x="416" y="292" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：人形高动态全身运控 Sim2Real 鸿沟</text>
+  <text x="416" y="314" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：残差动力学模型对齐真机物理</text>
+  <text x="416" y="348" fill="#FB7185" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L3→L4 全身控制深水区</text>
+
+  <rect x="748" y="240" width="328" height="128" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="768" y="268" fill="#BAE6FD" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">06 · UMI &amp; AgiBot World</text>
+  <text x="768" y="292" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">攻克：真机数据太贵、场景单一、脏乱差</text>
+  <text x="768" y="314" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">核心武器：无本体手持采集 vs 车队质控工厂</text>
+  <text x="768" y="348" fill="#38BDF8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">层级：L2→L3 数据工程底座</text>
+</svg>

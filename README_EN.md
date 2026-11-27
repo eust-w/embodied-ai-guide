@@ -6,7 +6,7 @@
 
 [![Style](https://img.shields.io/badge/Focus-Architecture%20%26%20Trade--offs-0EA5E9)](#)
 [![Teardowns](https://img.shields.io/badge/Player%20Teardowns-10%20Global%20%2B%2011%20China-F59E0B)](03-company-teardowns/landscape-matrix.md)
-[![Visuals](https://img.shields.io/badge/Original%20SVGs-9%20Architecture%20Diagrams-10B981)](#visual-architecture-highlights)
+[![Visuals](https://img.shields.io/badge/Original%20SVGs-10%20Architecture%20Diagrams-10B981)](#visual-architecture-highlights)
 [![Updated](https://img.shields.io/badge/Tracker-2026%20Active-8B5CF6)](05-frontier-updates/2026-monthly-log.md)
 
 ![Embodied AI Guide Full-Stack Panorama](assets/embodied-ai-panorama.svg)
@@ -34,6 +34,7 @@ Most `awesome-embodied-ai` repos are link graveyards. **Embodied AI Guide** is w
 - **200ms Latency Budget & Real-Time Chunking (RTC)**: [`assets/rtc-latency-budget.svg`](assets/rtc-latency-budget.svg)
 - **Hardware Impossible Triangle & End-Effector Tiers**: [`assets/hardware-impossible-triangle.svg`](assets/hardware-impossible-triangle.svg)
 - **2022–2026 10-Pillar Paper Evolution Map**: [`assets/embodied-paper-evolution.svg`](assets/embodied-paper-evolution.svg)
+- **6 Seminal Paper Deep-Dives Puzzle**: [`assets/paper-deep-dives-map.svg`](assets/paper-deep-dives-map.svg)
 
 ---
 
@@ -43,7 +44,7 @@ Most `awesome-embodied-ai` repos are link graveyards. **Embodied AI Guide** is w
 - **01. Tech Debates**: [VLA vs. World Model](01-tech-debates/vla-vs-world-model.md) · [Sim vs. Real Data](01-tech-debates/sim-vs-real-data.md) · [Humanoid vs. Wheeled](01-tech-debates/humanoid-vs-wheeled.md)
 - **02. System Architecture**: [Data Pipeline](02-system-architecture/01-data-pipeline.md) · [Brain & Cerebellum](02-system-architecture/02-brain-and-cerebellum.md) · [Sim2Real & Deployment](02-system-architecture/03-sim2real-and-deploy.md) · [Hardware Constraints](02-system-architecture/04-hardware-constraints.md)
 - **03. Company Teardowns (21 Players)**: [Global Matrix](03-company-teardowns/landscape-matrix.md) · [Overseas (10)](03-company-teardowns/overseas/README.md) · [China (11)](03-company-teardowns/china/README.md)
-- **04. Curated Radar & 05. 2026 Frontier Log**: [L1→L4 Progressive Curriculum](04-curated-radar/progressive-curriculum.md) · [10-Pillar Milestone Papers](04-curated-radar/must-read-papers.md) · [Open-Source Picks](04-curated-radar/open-source-picks.md) · [2026 Monthly Log](05-frontier-updates/2026-monthly-log.md)
+- **04. Curated Radar & 05. 2026 Frontier Log**: [L1→L4 Progressive Curriculum](04-curated-radar/progressive-curriculum.md) · [10-Pillar Milestone Papers](04-curated-radar/must-read-papers.md) · [6 Paper Deep-Dives](04-curated-radar/paper-deep-dives/README.md) · [Open-Source Picks](04-curated-radar/open-source-picks.md) · [2026 Monthly Log](05-frontier-updates/2026-monthly-log.md)
 
 ---
 

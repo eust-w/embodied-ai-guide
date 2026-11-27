@@ -4,6 +4,8 @@
 
 ![具身智能 10 大方向与里程碑论文演进图谱](../assets/embodied-paper-evolution.svg)
 
+> **深度精读入口**：想跳过摘要直接啃透最关键的 6 组奠基与前沿论文？进入 **[6 篇核心论文单篇硬核深挖](paper-deep-dives/README.md)**（Diffusion Policy/ACT · π0/π0.5 · FAST/RTC · V-JEPA 2/Cosmos · ASAP/HumanPlus · UMI/AgiBot World）。
+
 ---
 
 ## 方向一：模仿学习与连续动作生成基石（L2 必修）
