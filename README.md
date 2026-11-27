@@ -69,12 +69,14 @@
 ---
 
 ### 07. 具身智能架构师实战实验室（可运行核心代码）
-- [实战实验室总览（5 大自包含核心模块，L2 → 整机架构师）](07-hands-on-lab/README.md)
+- [实战实验室总览（7 大自包含核心模块，L2 → 整机架构师）](07-hands-on-lab/README.md)
 - [Lab 01：时间同步、静止帧裁剪与 6D 旋转表示](07-hands-on-lab/01-data-sync-and-6d-rotation.md)
 - [Lab 02：PyTorch Flow Matching Action Expert](07-hands-on-lab/02-flow-matching-action-expert.md)
 - [Lab 03：Real-Time Chunking (RTC) 异步平滑调度器](07-hands-on-lab/03-rtc-async-deployment.md)
 - [Lab 04：1000Hz System 0 确定性安全护栏](07-hands-on-lab/04-system0-safety-and-wbc.md)
 - [Lab 05：AGI 人形机器人全栈运行时总装蓝图](07-hands-on-lab/05-end-to-end-humanoid-blueprint.md)
+- [Lab 06：双足人形全身抗推平衡控制（LIPM + WBC）](07-hands-on-lab/06-humanoid-wbc-balance.md)
+- [Lab 07：真机部署 P50/P95/P99 尾延迟压测基准](07-hands-on-lab/07-vla-latency-profiler.md)
 
 ---
 

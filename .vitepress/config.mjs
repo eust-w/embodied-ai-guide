@@ -92,7 +92,9 @@ export default defineConfig({
           { text: 'Lab 02 Flow Matching 动作专家', link: '/07-hands-on-lab/02-flow-matching-action-expert' },
           { text: 'Lab 03 RTC 异步平滑调度', link: '/07-hands-on-lab/03-rtc-async-deployment' },
           { text: 'Lab 04 System 0 安全护栏', link: '/07-hands-on-lab/04-system0-safety-and-wbc' },
-          { text: 'Lab 05 人形全栈运行时总装', link: '/07-hands-on-lab/05-end-to-end-humanoid-blueprint' }
+          { text: 'Lab 05 人形全栈运行时总装', link: '/07-hands-on-lab/05-end-to-end-humanoid-blueprint' },
+          { text: 'Lab 06 双足全身抗推平衡', link: '/07-hands-on-lab/06-humanoid-wbc-balance' },
+          { text: 'Lab 07 真机 P99 延迟压测', link: '/07-hands-on-lab/07-vla-latency-profiler' }
         ]
       },
       {
