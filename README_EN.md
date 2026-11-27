@@ -46,6 +46,10 @@ Most `awesome-embodied-ai` repos are link graveyards. **Embodied AI Guide** is w
 
 ---
 
+- **06. Zero-Overlap Role Playbooks (L2/L3 Deep Dives)**: [Software & Data Infra](06-role-playbooks/01-software-infra.md) · [ML/VLA Engineers](06-role-playbooks/02-ml-vla-engineer.md) · [Robotics Controls](06-role-playbooks/03-robotics-control.md) · [PMs, Founders & Investors](06-role-playbooks/04-pm-founder-investor.md) · [Students & Researchers](06-role-playbooks/05-student-researcher.md)
+
+---
+
 ## Contribute & Debate
 
 We welcome field engineers to challenge claims, submit real-robot pitfalls, or help expand English translations! See [CONTRIBUTING.md](CONTRIBUTING.md).

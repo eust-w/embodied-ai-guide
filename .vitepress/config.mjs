@@ -15,7 +15,8 @@ export default defineConfig({
       { text: '02 硬核全栈', link: '/02-system-architecture/01-data-pipeline' },
       { text: '03 玩家图谱', link: '/03-company-teardowns/landscape-matrix' },
       { text: '04 买手精选', link: '/04-curated-radar/must-read-papers' },
-      { text: '05 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
+      { text: '05 前沿月报', link: '/05-frontier-updates/2026-monthly-log' },
+      { text: '06 角色实战', link: '/06-role-playbooks/01-software-infra' }
     ],
     sidebar: [
       {
@@ -70,6 +71,16 @@ export default defineConfig({
           { text: '国内 · 千寻智能 Spirit AI', link: '/03-company-teardowns/china/spirit-ai' },
           { text: '国内 · 优必选 UBTECH', link: '/03-company-teardowns/china/ubtech' },
           { text: '国内 · 乐聚智能 Leju KUAVO', link: '/03-company-teardowns/china/leju' }
+        ]
+      },
+      {
+        text: '06. 角色专属实战手册（L2/L3 零重叠）',
+        items: [
+          { text: '01. 软件 / Data Infra 实战', link: '/06-role-playbooks/01-software-infra' },
+          { text: '02. CV / LLM / VLA 算法实战', link: '/06-role-playbooks/02-ml-vla-engineer' },
+          { text: '03. 控制与学习型策略融合', link: '/06-role-playbooks/03-robotics-control' },
+          { text: '04. 产品 / 创始人 / 投资人尽调', link: '/06-role-playbooks/04-pm-founder-investor' },
+          { text: '05. 高校硕博低预算突围', link: '/06-role-playbooks/05-student-researcher' }
         ]
       },
       {

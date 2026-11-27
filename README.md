@@ -56,6 +56,16 @@
 
 ---
 
+### 06. 角色专属实战手册（L2 实操 × L3 决策 · 零重叠）
+- [分角色 × 分层次导航总图（公共 L1 底座 + 专属入口）](00-start-here/05-role-playbooks.md)
+- [01. 软件 / 后端 / Infra 工程师：Embodied Data Infra 与低延迟部署](06-role-playbooks/01-software-infra.md)
+- [02. CV / LLM / 多模态算法工程师：VLA 微调、共训与闭环评测](06-role-playbooks/02-ml-vla-engineer.md)
+- [03. 自动化 / 嵌入式 / 控制工程师：传统控制与学习型策略融合边界](06-role-playbooks/03-robotics-control.md)
+- [04. 产品 / 创始人 / 投资人：具身项目尽调 10 问与商业 ROI 算账](06-role-playbooks/04-pm-founder-investor.md)
+- [05. 高校本硕博 / 科研新人：万元级最小实验栈与顶会选题突围](06-role-playbooks/05-student-researcher.md)
+
+---
+
 ## 视频合集入口（Single Source of Truth）
 
 本项目采用**文档与视频联动**模式：每章定稿后，直接基于本仓库的架构图与对比矩阵录制“白板/图表推演流”深度解析视频，同步发布于 **B 站** 与 **YouTube**。
