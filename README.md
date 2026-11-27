@@ -68,6 +68,16 @@
 
 ---
 
+### 07. 具身智能架构师实战实验室（可运行核心代码）
+- [实战实验室总览（5 大自包含核心模块，L2 → 整机架构师）](07-hands-on-lab/README.md)
+- [Lab 01：时间同步、静止帧裁剪与 6D 旋转表示](07-hands-on-lab/01-data-sync-and-6d-rotation.md)
+- [Lab 02：PyTorch Flow Matching Action Expert](07-hands-on-lab/02-flow-matching-action-expert.md)
+- [Lab 03：Real-Time Chunking (RTC) 异步平滑调度器](07-hands-on-lab/03-rtc-async-deployment.md)
+- [Lab 04：1000Hz System 0 确定性安全护栏](07-hands-on-lab/04-system0-safety-and-wbc.md)
+- [Lab 05：AGI 人形机器人全栈运行时总装蓝图](07-hands-on-lab/05-end-to-end-humanoid-blueprint.md)
+
+---
+
 ## 视频合集入口（Single Source of Truth）
 
 本项目采用**文档与视频联动**模式：每章定稿后，直接基于本仓库的架构图与对比矩阵录制“白板/图表推演流”深度解析视频，同步发布于 **B 站** 与 **YouTube**。

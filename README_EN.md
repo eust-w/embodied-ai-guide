@@ -52,6 +52,10 @@ Most `awesome-embodied-ai` repos are link graveyards. **Embodied AI Guide** is w
 
 ---
 
+- **07. Hands-On Architect Labs (Runnable Python/PyTorch Core)**: [Labs Overview](07-hands-on-lab/README.md) · [Lab 01 Time-Sync & 6D Rot](07-hands-on-lab/01-data-sync-and-6d-rotation.md) · [Lab 02 Flow Matching VLA](07-hands-on-lab/02-flow-matching-action-expert.md) · [Lab 03 RTC Scheduler](07-hands-on-lab/03-rtc-async-deployment.md) · [Lab 04 System 0 Safety Shield](07-hands-on-lab/04-system0-safety-and-wbc.md) · [Lab 05 End-to-End Humanoid Loop](07-hands-on-lab/05-end-to-end-humanoid-blueprint.md)
+
+---
+
 ## Contribute & Debate
 
 We welcome field engineers to challenge claims, submit real-robot pitfalls, or help expand English translations! See [CONTRIBUTING.md](CONTRIBUTING.md).

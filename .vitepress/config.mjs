@@ -16,7 +16,8 @@ export default defineConfig({
       { text: '03 玩家图谱', link: '/03-company-teardowns/landscape-matrix' },
       { text: '04 买手精选', link: '/04-curated-radar/must-read-papers' },
       { text: '05 前沿月报', link: '/05-frontier-updates/2026-monthly-log' },
-      { text: '06 角色实战', link: '/06-role-playbooks/01-software-infra' }
+      { text: '06 角色实战', link: '/06-role-playbooks/01-software-infra' },
+      { text: '07 代码实验室', link: '/07-hands-on-lab/README' }
     ],
     sidebar: [
       {
@@ -81,6 +82,17 @@ export default defineConfig({
           { text: '03. 控制与学习型策略融合', link: '/06-role-playbooks/03-robotics-control' },
           { text: '04. 产品 / 创始人 / 投资人尽调', link: '/06-role-playbooks/04-pm-founder-investor' },
           { text: '05. 高校硕博低预算突围', link: '/06-role-playbooks/05-student-researcher' }
+        ]
+      },
+      {
+        text: '07. 架构师代码实战实验室',
+        items: [
+          { text: '实验室总览', link: '/07-hands-on-lab/README' },
+          { text: 'Lab 01 时间同步与 6D 旋转', link: '/07-hands-on-lab/01-data-sync-and-6d-rotation' },
+          { text: 'Lab 02 Flow Matching 动作专家', link: '/07-hands-on-lab/02-flow-matching-action-expert' },
+          { text: 'Lab 03 RTC 异步平滑调度', link: '/07-hands-on-lab/03-rtc-async-deployment' },
+          { text: 'Lab 04 System 0 安全护栏', link: '/07-hands-on-lab/04-system0-safety-and-wbc' },
+          { text: 'Lab 05 人形全栈运行时总装', link: '/07-hands-on-lab/05-end-to-end-humanoid-blueprint' }
         ]
       },
       {
