@@ -57,14 +57,14 @@ flowchart TB
 
 ### 01. 路线之争：行业核心分歧与权衡
 - [端到端 VLA vs 世界模型（World Model）](01-tech-debates/vla-vs-world-model.md)（已发布）
-- [仿真合成数据 vs 真机遥操作](01-tech-debates/sim-vs-real-data.md)（骨架已建，持续深化）
-- [双足人形 vs 轮式双臂](01-tech-debates/humanoid-vs-wheeled.md)（骨架已建，持续深化）
+- [仿真合成数据 vs 真机遥操作](01-tech-debates/sim-vs-real-data.md)（已发布）
+- [双足人形 vs 轮式双臂](01-tech-debates/humanoid-vs-wheeled.md)（已发布）
 
 ### 02. 硬核全栈：具身系统的五脏六腑
-- [01. 数据基建：视频 / 点云 / 触觉多模态清洗与流转](02-system-architecture/01-data-pipeline.md)
-- [02. 大小脑协同：慢思考（VLM）与快执行（低延迟控制）](02-system-architecture/02-brain-and-cerebellum.md)
-- [03. 真机部署：推理加速、端云协同与误差收敛](02-system-architecture/03-sim2real-and-deploy.md)
-- [04. 硬件约束：灵巧手、视触觉传感器与算力功耗墙](02-system-architecture/04-hardware-constraints.md)
+- [01. 数据基建：视频 / 点云 / 触觉多模态清洗与流转](02-system-architecture/01-data-pipeline.md)（已发布）
+- [02. 大小脑协同：慢思考（VLM）与快执行（低延迟控制）](02-system-architecture/02-brain-and-cerebellum.md)（已发布）
+- [03. 真机部署：推理加速、端云协同与误差收敛](02-system-architecture/03-sim2real-and-deploy.md)（已发布）
+- [04. 硬件约束：灵巧手、视触觉传感器与算力功耗墙](02-system-architecture/04-hardware-constraints.md)（已发布）
 
 ### 03. 玩家图谱：全球头部公司技术栈逆向
 - [全球头部玩家全景对比矩阵（技术路线 × 落地场景）](03-company-teardowns/landscape-matrix.md)（已发布）
@@ -88,7 +88,7 @@ flowchart TB
 | 期数 | 对应章节 | 视频脚本 | B 站 / YouTube 链接 |
 | :--- | :--- | :--- | :--- |
 | **EP01** | 00-01 本质区别 & 全书全景图 | [EP01 推演脚本](video-scripts/EP01-embodied-panorama.md) | `[待发布后填入链接]` |
-| **EP02** | 01-01 端到端 VLA vs 世界模型 | 规划中 | `[待发布后填入链接]` |
+| **EP02** | 01-01 端到端 VLA vs 世界模型 | [EP02 推演脚本](video-scripts/EP02-vla-vs-world-model.md) | `[待发布后填入链接]` |
 
 ---
 
