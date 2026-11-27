@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="accentAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="17" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#334155" opacity="0.35">
+    <circle cx="40" cy="40" r="1.5"/><circle cx="80" cy="40" r="1.5"/><circle cx="1120" cy="40" r="1.5"/><circle cx="1160" cy="40" r="1.5"/>
+    <circle cx="40" cy="520" r="1.5"/><circle cx="80" cy="520" r="1.5"/><circle cx="1120" cy="520" r="1.5"/><circle cx="1160" cy="520" r="1.5"/>
+  </g>
+
+  <!-- Header -->
+  <text x="600" y="54" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Inter, sans-serif" font-size="28" font-weight="700" letter-spacing="1">EMBODIED AI GUIDE · 具身智能全栈认知全景图</text>
+  <text x="600" y="84" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Inter, sans-serif" font-size="14">重认知 · 轻代码 · 系统架构推演 · 路线权衡（Trade-off）· 全球 9 大玩家技术栈逆向</text>
+  <line x1="260" y1="102" x2="940" y2="102" stroke="url(#accentCyan)" stroke-width="2" opacity="0.7"/>
+
+  <!-- LAYER 1: DATA & SIM -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="126" width="346" height="346" rx="14" fill="url(#cardBlue)" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.65"/>
+    <rect x="44" y="126" width="346" height="44" rx="14" fill="#0EA5E9" fill-opacity="0.18"/>
+    <text x="217" y="154" text-anchor="middle" fill="#38BDF8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700">01 · 数据与仿真基建 (Data Flywheel)</text>
+  </g>
+  <rect x="64" y="188" width="306" height="74" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="80" y="214" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">真机遥操作 &amp; 手持数采 (L2)</text>
+  <text x="80" y="238" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">AgiBot World · UMI · ALOHA · 硬件时间同步</text>
+
+  <rect x="64" y="276" width="306" height="74" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="80" y="302" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">物理仿真 &amp; 神经合成 (L1)</text>
+  <text x="80" y="326" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">Isaac Lab · MimicGen · Cosmos 合成轨迹</text>
+
+  <rect x="64" y="364" width="306" height="88" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="80" y="390" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">数据标准化 &amp; 失败回流 (L0/L3)</text>
+  <text x="80" y="414" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">LeRobotDataset (Parquet + MP4) 事实标准</text>
+  <text x="80" y="434" fill="#38BDF8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">互联网图文先验 + 真机 DAgger 纠错闭环</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 398 298 L 420 298" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="424,298 415,292 415,304" fill="#38BDF8"/>
+
+  <!-- LAYER 2: MODELS & DEBATES -->
+  <g filter="url(#shadow)">
+    <rect x="427" y="126" width="346" height="346" rx="14" fill="url(#cardBlue)" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.7"/>
+    <rect x="427" y="126" width="346" height="44" rx="14" fill="#F59E0B" fill-opacity="0.16"/>
+    <text x="600" y="154" text-anchor="middle" fill="#FBBF24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700">02 · 模型架构与路线之争 (Brain)</text>
+  </g>
+  <rect x="447" y="188" width="306" height="74" rx="10" fill="#0F172A" stroke="#451A03" stroke-width="1"/>
+  <text x="463" y="214" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">大脑 System 2 · 慢思考 VLM (1-10Hz)</text>
+  <text x="463" y="238" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">长程子任务拆解 · 空间定位 · 多尺度具身记忆</text>
+
+  <rect x="447" y="276" width="306" height="74" rx="10" fill="#0F172A" stroke="#451A03" stroke-width="1"/>
+  <text x="463" y="302" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">小脑 System 1 · 快执行 VLA (20-200Hz)</text>
+  <text x="463" y="326" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">π0.5/π0.7 · Helix 02 · GO-1 · Flow Matching</text>
+
+  <rect x="447" y="364" width="306" height="88" rx="10" fill="#0F172A" stroke="#451A03" stroke-width="1"/>
+  <text x="463" y="390" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">世界模型 &amp; WAM 合流趋势</text>
+  <text x="463" y="414" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">Cosmos 3 · GR00T N1.6 · Skild S1 · WALL-B</text>
+  <text x="463" y="434" fill="#FBBF24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">离线世界模型造经验 + 在线 VLA 释放肌肉记忆</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 781 298 L 803 298" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="807,298 798,292 798,304" fill="#10B981"/>
+
+  <!-- LAYER 3: DEPLOY & HARDWARE -->
+  <g filter="url(#shadow)">
+    <rect x="810" y="126" width="346" height="346" rx="14" fill="url(#cardBlue)" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.7"/>
+    <rect x="810" y="126" width="346" height="44" rx="14" fill="#10B981" fill-opacity="0.16"/>
+    <text x="983" y="154" text-anchor="middle" fill="#34D399" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700">03 · 真机部署与硬件约束 (Body)</text>
+  </g>
+  <rect x="830" y="188" width="306" height="74" rx="10" fill="#0F172A" stroke="#064E3B" stroke-width="1"/>
+  <text x="846" y="214" fill="#D1FAE5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">异步推理加速 &amp; 安全护栏</text>
+  <text x="846" y="238" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">RTC 前缀约束 · OpenVLA-OFT · 1000Hz 伺服限幅</text>
+
+  <rect x="830" y="276" width="306" height="74" rx="10" fill="#0F172A" stroke="#064E3B" stroke-width="1"/>
+  <text x="846" y="302" fill="#D1FAE5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">本体形态 ROI 权衡</text>
+  <text x="846" y="326" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">双足人形 (G1/Optimus/Figure) vs 轮式双臂</text>
+
+  <rect x="830" y="364" width="306" height="88" rx="10" fill="#0F172A" stroke="#064E3B" stroke-width="1"/>
+  <text x="846" y="390" fill="#D1FAE5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700">灵巧手 · 视触觉 · 功耗墙</text>
+  <text x="846" y="414" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">GelSight / Digit 360 · XHAND1 · 算力散热三角</text>
+  <text x="846" y="434" fill="#34D399" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">交付指标：P99 延迟 · 动作平滑度 · MTBF 时长</text>
+
+  <!-- Bottom Footer Bar -->
+  <rect x="44" y="492" width="1112" height="44" rx="10" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+  <text x="600" y="519" text-anchor="middle" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13">开源电子书 &amp; B站/YouTube 图表推演同步更新 ｜ github.com/eust-w/embodied-ai-guide</text>
+</svg>

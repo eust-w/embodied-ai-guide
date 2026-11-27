@@ -1,0 +1,74 @@
+import { defineConfig } from 'vitepress'
+
+export default defineConfig({
+  lang: 'zh-CN',
+  title: 'Embodied AI Guide',
+  description: '具身智能全栈认知与玩家图谱：重认知、轻代码的中文开源电子书',
+  base: '/embodied-ai-guide/',
+  lastUpdated: true,
+  srcExclude: ['**/node_modules/**', '**/video-scripts/**'],
+  themeConfig: {
+    nav: [
+      { text: '首页藏宝图', link: '/' },
+      { text: '00 新手村', link: '/00-start-here/01-what-is-embodied' },
+      { text: '01 路线之争', link: '/01-tech-debates/vla-vs-world-model' },
+      { text: '02 硬核全栈', link: '/02-system-architecture/01-data-pipeline' },
+      { text: '03 玩家图谱', link: '/03-company-teardowns/landscape-matrix' },
+      { text: '05 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
+    ],
+    sidebar: [
+      {
+        text: '00. 新手村：建立全局观',
+        items: [
+          { text: '01. 具身智能的本质区别', link: '/00-start-here/01-what-is-embodied' },
+          { text: '02. 黑话祛魅词典', link: '/00-start-here/02-jargon-buster' },
+          { text: '03. 不同背景转行与入门路径', link: '/00-start-here/03-learning-roadmap' }
+        ]
+      },
+      {
+        text: '01. 路线之争：核心分歧与权衡',
+        items: [
+          { text: '端到端 VLA vs 世界模型', link: '/01-tech-debates/vla-vs-world-model' },
+          { text: '仿真合成数据 vs 真机遥操作', link: '/01-tech-debates/sim-vs-real-data' },
+          { text: '双足人形 vs 轮式双臂', link: '/01-tech-debates/humanoid-vs-wheeled' }
+        ]
+      },
+      {
+        text: '02. 硬核全栈：系统五脏六腑',
+        items: [
+          { text: '01. 多模态数据基建', link: '/02-system-architecture/01-data-pipeline' },
+          { text: '02. 大小脑协同与记忆', link: '/02-system-architecture/02-brain-and-cerebellum' },
+          { text: '03. 真机部署与延迟预算', link: '/02-system-architecture/03-sim2real-and-deploy' },
+          { text: '04. 灵巧手、视触觉与功耗墙', link: '/02-system-architecture/04-hardware-constraints' }
+        ]
+      },
+      {
+        text: '03. 玩家图谱：全球 9 大公司逆向',
+        items: [
+          { text: '全球玩家全景对比矩阵', link: '/03-company-teardowns/landscape-matrix' },
+          { text: '海外 · Physical Intelligence (π)', link: '/03-company-teardowns/overseas/physical-intelligence' },
+          { text: '海外 · Figure AI', link: '/03-company-teardowns/overseas/figure-ai' },
+          { text: '海外 · Skild AI', link: '/03-company-teardowns/overseas/skild-ai' },
+          { text: '海外 · Tesla Optimus', link: '/03-company-teardowns/overseas/tesla-optimus' },
+          { text: '国内 · 宇树科技 Unitree', link: '/03-company-teardowns/china/unitree' },
+          { text: '国内 · 智元机器人 AgiBot', link: '/03-company-teardowns/china/agibot' },
+          { text: '国内 · 银河通用 Galbot', link: '/03-company-teardowns/china/galbot' },
+          { text: '国内 · 星动纪元 ROBOTERA', link: '/03-company-teardowns/china/robot-era' },
+          { text: '国内 · 自变量机器人 X Square', link: '/03-company-teardowns/china/x-square-robot' }
+        ]
+      },
+      {
+        text: '04. 买手级精选 & 05. 前沿月报',
+        items: [
+          { text: '必读论文精讲', link: '/04-curated-radar/must-read-papers' },
+          { text: '开源框架与避坑指南', link: '/04-curated-radar/open-source-picks' },
+          { text: '2026 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
+        ]
+      }
+    ],
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/eust-w/embodied-ai-guide' }
+    ],
+    search: { provider: 'local' }
+  }
+})

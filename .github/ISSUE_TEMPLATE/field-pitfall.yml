@@ -1,0 +1,30 @@
+name: "🛠️ 一线真机踩坑 / 避坑指南投稿"
+description: "分享你在遥操作、数据清洗、仿真迁移或真机部署中踩过的真实硬坑"
+title: "[避坑] "
+labels: ["field-pitfall"]
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "所属全栈环节"
+      options:
+        - "数据采集与时间同步"
+        - "仿真与 Sim2Real"
+        - "VLA / 世界模型训练"
+        - "真机部署与推理延迟"
+        - "硬件 / 灵巧手 / 传感器"
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: "踩坑现象与根因"
+      placeholder: "例如：相机帧与关节状态差了 60ms 导致高频抖动..."
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: "最终验证有效的解法"
+    validations:
+      required: true

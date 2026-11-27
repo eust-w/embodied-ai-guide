@@ -1,0 +1,14 @@
+{
+  "name": "embodied-ai-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "具身智能全栈认知与玩家图谱：面向中文开发者的开源电子书",
+  "scripts": {
+    "docs:dev": "vitepress dev .",
+    "docs:build": "vitepress build .",
+    "docs:preview": "vitepress preview ."
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

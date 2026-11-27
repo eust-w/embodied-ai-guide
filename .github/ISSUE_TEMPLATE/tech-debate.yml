@@ -1,0 +1,26 @@
+name: "⚔️ 路线辩论 / 反例挑战"
+description: "对书中的技术路线判断、权衡结论或公司拆解提出反例与深度辩论"
+title: "[辩论] "
+labels: ["tech-debate"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: "涉及章节或公司"
+      placeholder: "例如：01-tech-debates/vla-vs-world-model.md"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: "你挑战的原文观点"
+      placeholder: "贴出你认为有偏差或过时的判断"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "你的反例、实测数据或权威来源链接"
+      placeholder: "越具体越好（硬件型号、延迟实测、开源复现链接或论文依据）"
+    validations:
+      required: true
