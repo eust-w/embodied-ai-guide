@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440">
+  <defs>
+    <linearGradient id="bcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="440" rx="16" fill="url(#bcBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="550" y="40" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">具身智能三层异步协同控制闭环（System 2 / System 1 / System 0）</text>
+  <text x="550" y="64" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">核心原则：慢思考负责泛化与记忆，快执行负责连续动作，脊髓层死守物理安全底线</text>
+
+  <!-- System 2 -->
+  <rect x="44" y="96" width="290" height="240" rx="14" fill="#1E293B" stroke="#818CF8" stroke-width="1.8"/>
+  <rect x="44" y="96" width="290" height="42" rx="14" fill="#6366F1" fill-opacity="0.22"/>
+  <text x="189" y="122" text-anchor="middle" fill="#A5B4FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">大脑 System 2 · 1–10 Hz</text>
+  <text x="64" y="168" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">核心模块：VLM / 具身推理模型</text>
+  <text x="64" y="196" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 长程自然语言子任务拆解</text>
+  <text x="64" y="220" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 空间定位与物体语义常识</text>
+  <text x="64" y="244" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 多尺度具身记忆（防循环）</text>
+  <text x="64" y="268" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 异常检测与失败重规划</text>
+  <rect x="64" y="288" width="250" height="32" rx="8" fill="#0F172A" stroke="#4F46E5" stroke-width="1"/>
+  <text x="189" y="309" text-anchor="middle" fill="#A5B4FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">代表：Gemini ER 2 · π0.5 子任务头</text>
+
+  <!-- Arrow S2 -> S1 -->
+  <line x1="336" y1="196" x2="394" y2="196" stroke="#818CF8" stroke-width="2.5"/>
+  <polygon points="402,196 392,190 392,202" fill="#818CF8"/>
+  <text x="368" y="182" text-anchor="middle" fill="#A5B4FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="10">子任务 /</text>
+  <text x="368" y="216" text-anchor="middle" fill="#A5B4FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="10">隐向量条件</text>
+
+  <!-- System 1 -->
+  <rect x="405" y="96" width="290" height="240" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="405" y="96" width="290" height="42" rx="14" fill="#0EA5E9" fill-opacity="0.22"/>
+  <text x="550" y="122" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">小脑 System 1 · 20–200 Hz</text>
+  <text x="425" y="168" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">核心模块：Action Expert / VLA</text>
+  <text x="425" y="196" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 腕部/头部高频多视角融合</text>
+  <text x="425" y="220" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• Flow Matching / Diffusion 采样</text>
+  <text x="425" y="244" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 连续动作块 (Action Chunking)</text>
+  <text x="425" y="268" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• RTC 异步前缀平滑续写</text>
+  <rect x="425" y="288" width="250" height="32" rx="8" fill="#0F172A" stroke="#0284C7" stroke-width="1"/>
+  <text x="550" y="309" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">代表：π0/π0.7 · Helix 02 · GO-1</text>
+
+  <!-- Arrow S1 -> S0 -->
+  <line x1="697" y1="196" x2="755" y2="196" stroke="#38BDF8" stroke-width="2.5"/>
+  <polygon points="763,196 753,190 753,202" fill="#38BDF8"/>
+  <text x="730" y="182" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="10">目标位姿 /</text>
+  <text x="730" y="216" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="10">关节轨迹</text>
+
+  <!-- System 0 -->
+  <rect x="766" y="96" width="290" height="240" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="766" y="96" width="290" height="42" rx="14" fill="#10B981" fill-opacity="0.22"/>
+  <text x="911" y="122" text-anchor="middle" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">脊髓 System 0 · 500–1000 Hz</text>
+  <text x="786" y="168" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">核心模块：WBC 与硬件安全护栏</text>
+  <text x="786" y="196" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 全身平衡与动力学追踪 (WBC)</text>
+  <text x="786" y="220" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 阻抗/力控柔顺与接触保护</text>
+  <text x="786" y="244" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 关节限位 / 自碰撞 / 过流急停</text>
+  <text x="786" y="268" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 网络超时自动安全降级</text>
+  <rect x="786" y="288" width="250" height="32" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1"/>
+  <text x="911" y="309" text-anchor="middle" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">硬底线：模型再离谱也不能撞机</text>
+
+  <!-- Feedback Loop Bar -->
+  <path d="M 911 336 L 911 388 L 189 388 L 189 344" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="189,336 183,346 195,346" fill="#F59E0B"/>
+  <line x1="550" y1="388" x2="550" y2="344" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="550,336 544,346 556,346" fill="#F59E0B"/>
+  <rect x="330" y="370" width="440" height="34" rx="17" fill="#451A03" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="550" y="392" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">物理世界闭环反馈：多目视觉 + 关节编码器 + 视触觉/六维力 + 跌倒/卡死告警</text>
+</svg>

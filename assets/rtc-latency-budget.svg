@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <defs>
+    <linearGradient id="rtcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="420" rx="16" fill="url(#rtcBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="550" y="38" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">真机部署延迟预算解剖 &amp; Real-Time Chunking (RTC) 异步平滑原理</text>
+
+  <!-- Top Section: 200ms Latency Breakdown -->
+  <text x="56" y="78" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">1. 典型边缘部署单步端到端延迟预算（总计 ~120–240ms，不仅只有 GPU 推理！）</text>
+
+  <rect x="56" y="94" width="145" height="52" rx="8" fill="#1D4ED8"/>
+  <text x="128" y="117" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">相机曝光采集</text>
+  <text x="128" y="135" text-anchor="middle" fill="#BFDBFE" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">15–33 ms</text>
+
+  <rect x="207" y="94" width="135" height="52" rx="8" fill="#0369A1"/>
+  <text x="274" y="117" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">CPU 缩放编码</text>
+  <text x="274" y="135" text-anchor="middle" fill="#BAE6FD" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">5–20 ms</text>
+
+  <rect x="348" y="94" width="165" height="52" rx="8" fill="#7C3AED"/>
+  <text x="430" y="117" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">局域网/端云传输</text>
+  <text x="430" y="135" text-anchor="middle" fill="#DDD6FE" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">5–40 ms (远端推理)</text>
+
+  <rect x="519" y="94" width="380" height="52" rx="8" fill="#D97706"/>
+  <text x="709" y="117" text-anchor="middle" fill="#FFFBEB" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">大参数 VLA 模型前向推理 + Action 去噪</text>
+  <text x="709" y="135" text-anchor="middle" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">30–150 ms（主瓶颈）</text>
+
+  <rect x="905" y="94" width="139" height="52" rx="8" fill="#059669"/>
+  <text x="974" y="117" text-anchor="middle" fill="#ECFDF5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">总线插值执行</text>
+  <text x="974" y="135" text-anchor="middle" fill="#A7F3D0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">2–10 ms</text>
+
+  <!-- Bottom Section: 3 Execution Modes Comparison -->
+  <text x="56" y="188" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">2. Action Chunk 执行模式对比：为什么必须上 Real-Time Chunking (RTC)？</text>
+
+  <!-- Mode A: Sync -->
+  <rect x="56" y="206" width="988" height="56" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="239" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">同步阻塞执行</text>
+  <rect x="210" y="218" width="200" height="32" rx="6" fill="#3B82F6"/>
+  <text x="310" y="239" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">执行 Chunk 1</text>
+  <rect x="416" y="218" width="110" height="32" rx="6" fill="#991B1B" stroke="#EF4444" stroke-dasharray="4,2"/>
+  <text x="471" y="239" text-anchor="middle" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">停机等推理</text>
+  <rect x="532" y="218" width="200" height="32" rx="6" fill="#3B82F6"/>
+  <text x="632" y="239" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">执行 Chunk 2</text>
+  <text x="755" y="239" fill="#F87171" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✗ 走一步顿一下，节拍慢且易失稳</text>
+
+  <!-- Mode B: Naive Async -->
+  <rect x="56" y="274" width="988" height="56" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="307" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">朴素异步执行</text>
+  <rect x="210" y="286" width="220" height="32" rx="6" fill="#3B82F6"/>
+  <text x="320" y="307" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">执行 Chunk 1</text>
+  <rect x="434" y="286" width="18" height="32" rx="3" fill="#EF4444"/>
+  <text x="443" y="307" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700">!</text>
+  <rect x="456" y="286" width="220" height="32" rx="6" fill="#F59E0B"/>
+  <text x="566" y="307" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">直接硬切 Chunk 2</text>
+  <text x="700" y="307" fill="#FBBF24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✗ 块间位姿不连续 → 剧烈抖动/撞机</text>
+
+  <!-- Mode C: RTC -->
+  <rect x="56" y="342" width="988" height="60" rx="10" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-width="1.5"/>
+  <text x="76" y="376" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">RTC 异步平滑</text>
+  <rect x="210" y="356" width="160" height="32" rx="6" fill="#0284C7"/>
+  <text x="290" y="377" text-anchor="middle" fill="#FFF" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Chunk 1 执行中</text>
+  <rect x="370" y="356" width="110" height="32" rx="6" fill="#10B981" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="425" y="377" text-anchor="middle" fill="#022C22" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700">已承诺前缀锁死</text>
+  <rect x="480" y="356" width="196" height="32" rx="6" fill="#14B8A6"/>
+  <text x="578" y="377" text-anchor="middle" fill="#022C22" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700">条件续写 Chunk 2</text>
+  <text x="700" y="376" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">✓ 零停顿 + 轨迹平滑无跳变 (π RTC)</text>
+</svg>

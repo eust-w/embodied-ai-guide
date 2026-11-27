@@ -4,6 +4,8 @@
 
 ## 一、三层异步协同标准架构
 
+![具身智能三层异步协同控制闭环](../assets/brain-cerebellum-loop.svg)
+
 ```mermaid
 flowchart TB
     USER["人类高层指令<br/>例如：把桌上用过的碗放进洗碗机并擦干水渍"] --> S2

@@ -4,6 +4,8 @@
 
 ## 一、延迟预算解剖：你的 200ms 到底花在哪了？
 
+![真机部署延迟预算与 RTC 异步平滑原理](../assets/rtc-latency-budget.svg)
+
 很多人只盯着 GPU 模型前向推理耗时，却忽略了真机系统里其他致命延迟环节（[Physical Intelligence RTC 论文](https://arxiv.org/html/2506.07339v1) 专门拆解了边缘部署中图像缩放、网络往返与前向推理的真实开销）：
 
 ```mermaid
