@@ -86,7 +86,8 @@ export default defineConfig({
       {
         text: '04. 买手级精选 & 05. 前沿月报',
         items: [
-          { text: '必读论文精讲', link: '/04-curated-radar/must-read-papers' },
+          { text: 'L1 → L4 渐进式进阶总纲', link: '/04-curated-radar/progressive-curriculum' },
+          { text: '10 大方向里程碑论文全景', link: '/04-curated-radar/must-read-papers' },
           { text: '开源框架与避坑指南', link: '/04-curated-radar/open-source-picks' },
           { text: '2026 前沿月报', link: '/05-frontier-updates/2026-monthly-log' }
         ]

@@ -50,7 +50,8 @@
 - **国内主力（11 家）**：[宇树科技](03-company-teardowns/china/unitree.md) ｜ [智元机器人](03-company-teardowns/china/agibot.md) ｜ [银河通用](03-company-teardowns/china/galbot.md) ｜ [星动纪元](03-company-teardowns/china/robot-era.md) ｜ [自变量机器人](03-company-teardowns/china/x-square-robot.md) ｜ [星海图](03-company-teardowns/china/galaxea.md) ｜ [逐际动力](03-company-teardowns/china/limx-dynamics.md) ｜ [傅利叶智能](03-company-teardowns/china/fourier.md) ｜ [千寻智能](03-company-teardowns/china/spirit-ai.md) ｜ [优必选](03-company-teardowns/china/ubtech.md) ｜ [乐聚智能](03-company-teardowns/china/leju.md)
 
 ### 04. 买手级精选 & 05. 前沿月报
-- [必读论文精讲（4 大演进脉络 · 买手级精选）](04-curated-radar/must-read-papers.md)
+- [L1 → L4 渐进式进阶总纲（从零入门到前沿无人区）](04-curated-radar/progressive-curriculum.md)
+- [10 大方向 · 里程碑论文全景精讲（L2 奠基 → L4 前沿）](04-curated-radar/must-read-papers.md)
 - [开源框架与数据集点评（附一线避坑指南）](04-curated-radar/open-source-picks.md)
 - [2026 前沿月报与年度脉络复盘](05-frontier-updates/2026-monthly-log.md)
 

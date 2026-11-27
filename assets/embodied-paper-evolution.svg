@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 500" width="1160" height="500">
+  <defs>
+    <linearGradient id="peBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="500" rx="16" fill="url(#peBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="580" y="38" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">具身智能 2022–2026 核心研究方向与里程碑论文演进图谱（L2 奠基 → L4 前沿）</text>
+
+  <!-- Timeline Header -->
+  <line x1="60" y1="68" x2="1100" y2="68" stroke="#475569" stroke-width="2"/>
+  <text x="175" y="60" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="700">2022–2023 · 奠基破冰 (L2)</text>
+  <text x="455" y="60" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="12" font-weight="700">2024 · 开源爆发与 3D/VLA 成型 (L2→L3)</text>
+  <text x="745" y="60" text-anchor="middle" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12" font-weight="700">2025 · 开放世界与实时部署 (L3)</text>
+  <text x="1005" y="60" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="12" font-weight="700">2026 · WAM/全身/自博弈 (L4)</text>
+
+  <!-- Track 1: Policy & VLA -->
+  <rect x="44" y="88" width="1072" height="72" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="62" y="114" fill="#38BDF8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">脉络 1–2 · 动作生成 &amp; VLA</text>
+  <text x="62" y="138" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">ACT / Diffusion Policy / RT-2 / OXE</text>
+  <text x="315" y="138" fill="#38BDF8" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="340" y="138" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">DP3 · iDP3 · OpenVLA · π0 (Flow)</text>
+  <text x="580" y="138" fill="#38BDF8" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="604" y="138" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">π0.5 · FAST · OpenVLA-OFT · Helix · GO-1</text>
+  <text x="872" y="138" fill="#38BDF8" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="896" y="138" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">π0.7 · Helix 02 · GR00T N1.6 · Gemini 2.5</text>
+
+  <!-- Track 2: World Models & Sim -->
+  <rect x="44" y="172" width="1072" height="72" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="62" y="198" fill="#FBBF24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">脉络 3–4 · 世界模型 &amp; 全身 RL / Sim2Real</text>
+  <text x="62" y="222" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">DreamerV3 · 传统域随机化</text>
+  <text x="315" y="222" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="340" y="222" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">HumanPlus · Isaac Lab 统一仿真</text>
+  <text x="580" y="222" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="604" y="222" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">V-JEPA 2 · ASAP · NVIDIA Cosmos · MuJoCo PG</text>
+  <text x="872" y="222" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="896" y="222" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Cosmos 3 WAM · V-JEPA 2.1 · Skild Self-Play</text>
+
+  <!-- Track 3: Spatial, Data & Nav -->
+  <rect x="44" y="256" width="1072" height="72" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="62" y="282" fill="#34D399" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">脉络 5–6 &amp; 10 · 空间推理 / 低成本数采 / 具身导航</text>
+  <text x="62" y="306" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">SayCan · VoxPoser 3D 值图</text>
+  <text x="315" y="306" fill="#34D399" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="340" y="306" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Mobile ALOHA · UMI · ReKep · NaVILA</text>
+  <text x="580" y="306" fill="#34D399" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="604" y="306" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">AgiBot World · LeRobotDataset 统一格式</text>
+  <text x="872" y="306" fill="#34D399" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="896" y="306" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">VLA-JEPA · 次优数据 Ambient Diffusion</text>
+
+  <!-- Track 4: Deploy, Tactile & Memory -->
+  <rect x="44" y="340" width="1072" height="72" rx="10" fill="#1E293B" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="62" y="366" fill="#C4B5FD" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">脉络 7–9 · 视触觉灵巧手 / 实时部署 / 具身记忆</text>
+  <text x="62" y="390" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">GelSight360 · 平面视触觉</text>
+  <text x="315" y="390" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="340" y="390" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Digit 360 · FlexiRay · 盲操触觉策略</text>
+  <text x="580" y="390" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="604" y="390" fill="#FEF3C7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Real-Time Chunking (RTC) · 多尺度记忆</text>
+  <text x="872" y="390" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="12">→</text>
+  <text x="896" y="390" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">OAT 分词 · FASTER · FutureRTC</text>
+
+  <!-- Footer -->
+  <rect x="44" y="432" width="1072" height="44" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="580" y="459" text-anchor="middle" fill="#CBD5E1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13">配合 04-curated-radar/progressive-curriculum.md 按 L1 → L4 阶梯逐层攻克，每篇均附 arXiv / 官博直达链接</text>
+</svg>
