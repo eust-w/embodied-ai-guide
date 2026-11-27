@@ -24,7 +24,8 @@ export default defineConfig({
           { text: '01. 具身智能的本质区别', link: '/00-start-here/01-what-is-embodied' },
           { text: '02. 黑话祛魅词典', link: '/00-start-here/02-jargon-buster' },
           { text: '03. 不同背景转行与入门路径', link: '/00-start-here/03-learning-roadmap' },
-          { text: '04. 求职与面试硬核题库', link: '/00-start-here/04-interview-guide' }
+          { text: '04. 求职与面试硬核题库', link: '/00-start-here/04-interview-guide' },
+          { text: '05. 分角色×分层次作战手册', link: '/00-start-here/05-role-playbooks' }
         ]
       },
       {

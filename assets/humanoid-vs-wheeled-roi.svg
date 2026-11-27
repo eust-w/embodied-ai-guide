@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="1100" height="390">
+  <defs>
+    <linearGradient id="hwRoiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="390" rx="16" fill="url(#hwRoiBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="550" y="38" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">路线之争 #3：双足人形 vs 轮式双臂 — 商业化 ROI 与形态选型对比</text>
+
+  <!-- Left: Bipedal -->
+  <rect x="48" y="68" width="480" height="240" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="48" y="68" width="480" height="40" rx="14" fill="#F59E0B" fill-opacity="0.18"/>
+  <text x="288" y="94" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">双足人形（Bipedal Humanoid）</text>
+  <text x="72" y="136" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 地形适配：可跨门槛、爬楼梯、进狭窄人类通道</text>
+  <text x="72" y="164" fill="#E2E8F0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 资本与生态：估值溢价最高，品牌与终局通用性最强</text>
+  <text x="72" y="192" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 工程代价：下肢持续耗电（常见 2–4h 续航），摔倒维修贵</text>
+  <text x="72" y="220" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 载荷约束：操作重物易引发全身动态失衡，WBC 复杂度高</text>
+  <rect x="72" y="244" width="432" height="44" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1"/>
+  <text x="288" y="271" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">代表：宇树 G1 · Tesla Optimus · Figure 03 · 电动 Atlas · Digit 5</text>
+
+  <!-- Right: Wheeled Dual-Arm -->
+  <rect x="572" y="68" width="480" height="240" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="572" y="68" width="480" height="40" rx="14" fill="#10B981" fill-opacity="0.18"/>
+  <text x="812" y="94" text-anchor="middle" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">轮式双臂 + 升降柱（Wheeled Dual-Arm）</text>
+  <text x="596" y="136" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 续航与稳度：静止作业几乎零功耗，轻松支撑 8–12h 班次</text>
+  <text x="596" y="164" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 研发聚焦：90% 精力直接砸在最值钱的“双臂精细操作”</text>
+  <text x="596" y="192" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 商业 ROI：成熟 AMR 底盘供应链，2026 最易跑通正向毛利</text>
+  <text x="596" y="220" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">• 空间限制：依赖平整硬质地面（但已覆盖 90% 工厂/商超/药房）</text>
+  <rect x="596" y="244" width="432" height="44" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1"/>
+  <text x="812" y="271" text-anchor="middle" fill="#A7F3D0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">代表：银河通用 Galbot G1 · 星海图 R1 · 自变量 Quanta X1 · 乐聚 5-W</text>
+
+  <!-- Bottom Pragmatic Takeaway -->
+  <rect x="48" y="326" width="1004" height="44" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="550" y="353" text-anchor="middle" fill="#E0F2FE" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">2026 头部共识：上肢操作大脑与数据格式统一，下肢按商业阶段自由切换轮式或双足（双形态并轨）</text>
+</svg>

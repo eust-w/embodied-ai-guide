@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430">
+  <defs>
+    <linearGradient id="vwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="430" rx="16" fill="url(#vwBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="550" y="38" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">路线之争 #1：端到端 VLA vs 世界模型（World Model / WAM）合流全景</text>
+
+  <!-- Left: End-to-End VLA -->
+  <rect x="44" y="68" width="470" height="252" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="44" y="68" width="470" height="42" rx="14" fill="#0EA5E9" fill-opacity="0.2"/>
+  <text x="279" y="94" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">流派 A：端到端 VLA（赢在当下高频执行）</text>
+  <text x="68" y="138" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">核心链路：RGB + 指令 + 状态 → VLM + Action Expert → 动作块</text>
+  <text x="68" y="168" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✓ 延迟优势：Flow Matching + RTC 可稳定跑 20–200Hz</text>
+  <text x="68" y="194" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✓ 工程成熟：OpenPI / GR00T / GO-1 开源生态已就绪</text>
+  <text x="68" y="220" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✗ 致命瓶颈：高度依赖昂贵的真机遥操作数据，反事实推理偏弱</text>
+  <rect x="68" y="246" width="422" height="54" rx="8" fill="#0F172A" stroke="#0284C7" stroke-width="1"/>
+  <text x="279" y="269" text-anchor="middle" fill="#BAE6FD" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">代表玩家</text>
+  <text x="279" y="289" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Physical Intelligence (π0.5/π0.7) · Figure (Helix 02) · DeepMind · 千寻</text>
+
+  <!-- VS Badge -->
+  <circle cx="550" cy="194" r="24" fill="#334155" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="550" y="200" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700">VS</text>
+
+  <!-- Right: World Model / WAM -->
+  <rect x="586" y="68" width="470" height="252" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="586" y="68" width="470" height="42" rx="14" fill="#F59E0B" fill-opacity="0.2"/>
+  <text x="821" y="94" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">流派 B：世界模型 / WAM（赢在物理因果与数据扩展）</text>
+  <text x="610" y="138" fill="#F8FAFC" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700">核心链路：观测 + 候选动作 → 预测物理演进 → 造数据 / 规划</text>
+  <text x="610" y="168" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✓ 数据上限：可吸收海量无动作标注互联网视频与交互仿真</text>
+  <text x="610" y="194" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✓ 物理因果：擅长长程反事实推演、避障与离线神经仿真评测</text>
+  <text x="610" y="220" fill="#FCA5A5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">✗ 致命瓶颈：在线推演算力极重，像素逼真 ≠ 接触力物理一致</text>
+  <rect x="610" y="246" width="422" height="54" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1"/>
+  <text x="821" y="269" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700">代表玩家</text>
+  <text x="821" y="289" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">NVIDIA (Cosmos 3 / GR00T) · Skild (Self-Play) · 1X World Model · WALL-B</text>
+
+  <!-- Bottom Convergence Banner -->
+  <path d="M 279 320 L 279 348 L 535 348" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M 821 320 L 821 348 L 565 348" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="96" y="346" width="908" height="58" rx="12" fill="#064E3B" fill-opacity="0.5" stroke="#10B981" stroke-width="1.6"/>
+  <text x="550" y="372" text-anchor="middle" fill="#6EE7B7" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">2026 终局合流架构：云端离线世界模型制造“物理经验” × 端侧在线 VLA 释放“肌肉记忆”</text>
+  <text x="550" y="393" text-anchor="middle" fill="#D1FAE5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12">不再二选一：World Model 做合成数据工厂与交互评测器，轻量 Action Expert 死守端侧毫秒级闭环</text>
+</svg>

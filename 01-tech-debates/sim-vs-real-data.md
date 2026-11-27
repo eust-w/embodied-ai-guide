@@ -13,6 +13,8 @@
 
 ## 二、2026 工业界共识：具身四层数据金字塔
 
+![具身四层数据金字塔与标准化流水线](../assets/data-pyramid-pipeline.svg)
+
 ```mermaid
 flowchart TB
     L3["L3 真机闭环纠错数据 (DAgger / 失败回流)<br/>占比最小，但决定 90% -> 99.5% 的商业交付生死线"]

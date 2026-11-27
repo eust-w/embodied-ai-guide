@@ -1,10 +1,12 @@
 # Embodied AI Guide：具身智能全栈认知与玩家图谱
 
+**简体中文** | [English](README_EN.md)
+
 > **重认知、轻代码｜拒绝论文堆砌与公关通稿，用高清全栈架构图、犀利路线权衡（Trade-off）与全球 21 家头部玩家技术栈逆向拆解，帮你建立具身智能的硬核全局观。**
 
 [![Content Style](https://img.shields.io/badge/定位-重认知·轻代码-0EA5E9)](#)
 [![Teardowns](https://img.shields.io/badge/玩家逆向-海外10家%20%2B%20国内11家-F59E0B)](03-company-teardowns/landscape-matrix.md)
-[![Format](https://img.shields.io/badge/形式-开源电子书%20%2B%205期视频脚本-10B981)](#视频合集入口)
+[![Format](https://img.shields.io/badge/形式-开源电子书%20%2B%206期视频脚本-10B981)](#视频合集入口)
 [![Updated](https://img.shields.io/badge/追踪周期-2026%20持续更新-8B5CF6)](05-frontier-updates/2026-monthly-log.md)
 
 ![Embodied AI Guide 全栈全景架构图](assets/embodied-ai-panorama.svg)
@@ -29,6 +31,7 @@
 - [02. 黑话祛魅词典：VLA、世界模型、Sim2Real、遥操作、大小脑](00-start-here/02-jargon-buster.md)
 - [03. 不同背景（软件 / 算法 / 自动化）的转行与入门路径](00-start-here/03-learning-roadmap.md)
 - [04. 具身智能求职与面试硬核题库（算法 / Data Infra / 真机部署）](00-start-here/04-interview-guide.md)
+- [05. 分角色 × 分层次学习作战手册（L1 扫盲 → L2 实操 → L3 决策）](00-start-here/05-role-playbooks.md)
 
 ### 01. 路线之争：行业核心分歧与权衡
 - [端到端 VLA vs 世界模型（World Model）](01-tech-debates/vla-vs-world-model.md)
@@ -64,6 +67,7 @@
 | **EP03** | 03 海内外头部具身公司硬核拆解 | [EP03 推演脚本](video-scripts/EP03-company-teardowns.md) | `[待发布后填入链接]` |
 | **EP04** | 01-02 & 02-01 四层数据金字塔与数据基建 | [EP04 推演脚本](video-scripts/EP04-data-and-sim2real.md) | `[待发布后填入链接]` |
 | **EP05** | 02-03 & 02-04 真机延迟预算、RTC 与硬件功耗墙 | [EP05 推演脚本](video-scripts/EP05-hardware-and-deploy.md) | `[待发布后填入链接]` |
+| **EP06** | 00-04 & 00-05 分角色转行避坑与面试硬核题库 | [EP06 推演脚本](video-scripts/EP06-career-and-roles.md) | `[待发布后填入链接]` |
 
 ---
 
